@@ -8,7 +8,7 @@
 >
 > **无需联网、数据不离本地的 PPT 智能进度条生成工具。**
 
-[在线演示 (Live Demo)](https://your-username.github.io/SlideMeter) ---
+[在线使用](https://www.asgeologeekfan.top/project/SlideMeter.html)
 
 ## 📖 简介 (Introduction)
 
